@@ -48,14 +48,14 @@
     }
   },
   "about": {
-    "eyebrow": " ABOUT ME",
+    "eyebrow": "ABOUT ME",
     "title": "Graphic Design for Creators",
     "profileImage": "assets/ashim-profile.jpg",
     "profileImageAlt": "Ashim, freelance graphic designer",
     "badgeTitle": "Freelance Graphic Designer",
     "badgeSubtitle": "Thumbnails, social & more",
     "lead": {
-      "prefix": "Hi, I'm ",
+      "prefix": "Hello",
       "name": "Ashim",
       "suffix": ", a freelance graphic designer creating scroll-stopping YouTube thumbnails and thoughtful visuals for creators and brands. From digital graphics to promotional artwork, I turn ideas into polished designs that stand out."
     },
