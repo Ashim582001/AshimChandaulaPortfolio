@@ -122,26 +122,32 @@
     "projects": [
       {
         "id": "doomed-01",
-        "title": "DOOMED",
-        "shortDescription": "",
+        "title": "नेवार र दलित ववादको वास्तवकता के हो?",
+        "shortDescription": "A bold, high-contrast podcast thumbnail featuring Sushant Pradhan and Ahuti facing each other, with the headline **“NEWAR DALIT CONFLICT”** in large white typography and a striking red highlight on “CONFLICT,” emphasizing the controversial caste identity debate in Nepal.",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Podcast",
         "date": "",
-        "role": "",
+        "role": "Thumbnail Designer",
         "tools": [],
         "technologies": [],
         "objective": "",
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+          "path": "assets/uploads/projects/doomed-01/cover-366531fcd79c560d4d87.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
           "alt": "Sample DOOMED thumbnail placeholder"
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "doomed-01-366531fcd79c-46gtwq1s",
+            "path": "assets/uploads/projects/doomed-01/gallery-366531fcd79c-366531fcd79c560d4d87.jpg",
+            "alt": "नेवार र दलित ववादको वास्तवकता के हो? gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=gVUE-NAkZcc&list=PL0dHRQbCQHJ1sYunJnj5nZjLFkeJYaoiY",
           "behance": "",
           "instagram": ""
         },
