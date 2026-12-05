@@ -1,0 +1,6 @@
+# Copy to .dev.vars for a LOCAL ONLY development OAuth app.
+# Do not commit .dev.vars or use production values for local development.
+GITHUB_CLIENT_ID=replace-with-github-oauth-client-id
+GITHUB_CLIENT_SECRET=replace-with-local-oauth-client-secret
+GITHUB_ALLOWED_USER_ID=replace-with-ashim582001-numeric-account-id
+SESSION_SECRET=replace-with-at-least-32-random-characters

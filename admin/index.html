@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0c10">
+  <title>Portfolio Admin</title>
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <main id="login-view" class="login-view" hidden>
+    <section class="login-card">
+      <a class="login-brand" href="/"><span class="brand-mark">A</span><span>Ashim <b>Designs</b><small>PORTFOLIO ADMIN</small></span></a>
+      <span class="eyebrow">PRIVATE WORKSPACE</span>
+      <h1>Manage your portfolio.</h1>
+      <p>Sign in with the authorized GitHub account to edit your website content.</p>
+      <a class="button button-primary login-button" href="/auth/login">Continue with GitHub <span aria-hidden="true">↗</span></a>
+      <p id="login-error" class="notice notice-error" role="status" hidden></p>
+      <p class="login-footnote">Access is limited by your GitHub account ID. Public registration is disabled.</p>
+    </section>
+  </main>
+
+  <div id="dashboard" class="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="login-brand" href="/" aria-label="Ashim Designs portfolio"><span class="brand-mark">A</span><span>Ashim <b>Designs</b><small>ADMIN STUDIO</small></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <button class="side-link active" data-view="overview"><span>▦</span>Overview</button>
+        <button class="side-link" data-view="projects"><span>▧</span>Projects <i id="project-count">0</i></button>
+        <button class="side-link" data-view="profile"><span>◉</span>Hero &amp; About</button>
+        <button class="side-link" data-view="content"><span>✳</span>Site content</button>
+        <button class="side-link" data-view="contact"><span>↗</span>Contact &amp; links</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="signed-in"><span class="online-dot"></span><span id="user-login">Signed in</span></div><button id="logout-button" class="side-link logout"><span>↪</span>Log out</button></div>
+    </aside>
+    <section class="main-panel">
+      <header class="topbar"><div><div class="breadcrumb">ASHIM DESIGNS <span>/</span> ADMIN</div><h1 id="page-title">Overview</h1></div><div class="top-actions"><span class="draft-pill"><i></i> Local draft</span><button id="export-button" class="button button-quiet">Download JSON</button><button id="publish-button" class="button button-primary">Save &amp; publish <span aria-hidden="true">↗</span></button></div></header>
+      <div id="global-notice" class="notice" role="status" hidden></div>
+      <div class="save-note">Draft changes and selected files stay in this tab until publish. A successful publish commits them to the configured GitHub branch.</div>
+      <section class="view active" id="view-overview">
+        <div class="welcome-row"><div><span class="eyebrow">YOUR CREATIVE SPACE</span><h2>Good work deserves a good home.</h2><p>Manage the content that appears on your public portfolio.</p></div><a class="button button-outline" href="/" target="_blank" rel="noreferrer">View portfolio ↗</a></div>
+        <div class="stats-grid"><article class="stat-card"><span>All projects</span><strong id="stat-projects">0</strong><small>Across your showcase</small></article><article class="stat-card"><span>Published</span><strong id="stat-published">0</strong><small>Visible to visitors</small></article><article class="stat-card"><span>Services</span><strong id="stat-services">0</strong><small>What you offer</small></article><article class="stat-card"><span>Testimonials</span><strong id="stat-testimonials">0</strong><small>Client feedback</small></article></div>
+        <div class="overview-grid"><article class="panel-card"><div class="panel-heading"><div><span class="eyebrow">SHOWCASE</span><h3>Recent projects</h3></div><button class="text-button" data-go="projects">Manage projects ↗</button></div><div id="overview-projects" class="overview-projects"></div></article><article class="panel-card quick-card"><span class="eyebrow">QUICK ACCESS</span><h3>Keep your portfolio current</h3><p>Update your introduction, add new work, or refresh your contact links from one place.</p><button class="quick-action" data-go="profile">Edit your introduction <span>→</span></button><button class="quick-action" data-go="contact">Update contact links <span>→</span></button></article></div>
+      </section>
+      <section class="view" id="view-projects"><div class="section-toolbar"><div><span class="eyebrow">SHOWCASE MANAGEMENT</span><h2>Your projects</h2><p>Reorder with the arrows. Draft projects stay hidden from the public showcase.</p></div><button id="add-project" class="button button-primary">＋ Add project</button></div><div id="projects-list" class="entry-list"></div></section>
+      <section class="view" id="view-profile"><div class="section-toolbar"><div><span class="eyebrow">FIRST IMPRESSIONS</span><h2>Hero &amp; About</h2><p>Shape your introduction and profile without changing the site layout.</p></div></div><div id="profile-editor" class="editor-grid"></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">ABOUT COPY</span><h3>Biography paragraphs</h3></div><button class="button button-outline" data-add="about-paragraphs">＋ Add paragraph</button></div><div id="about-paragraphs-list" class="entry-list compact"></div></div></section>
+      <section class="view" id="view-content"><div class="section-toolbar"><div><span class="eyebrow">CONTENT LIBRARY</span><h2>Site content</h2><p>Edit repeatable content. New services and entries are rendered dynamically.</p></div></div><div id="site-copy-editor" class="editor-grid"></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">NAVIGATION</span><h3>Menu links</h3></div><button class="button button-outline" data-add="navigation">＋ Add link</button></div><div id="navigation-list" class="entry-list compact"></div></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">SERVICES</span><h3>What you offer</h3></div><button class="button button-outline" data-add="services.items">＋ Add service</button></div><div id="services-list" class="entry-list compact"></div></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">SOCIAL PROOF</span><h3>Testimonials</h3></div><button class="button button-outline" data-add="testimonials.items">＋ Add testimonial</button></div><div id="testimonials-list" class="entry-list compact"></div></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">COMMON QUESTIONS</span><h3>FAQs</h3></div><button class="button button-outline" data-add="faq.items">＋ Add FAQ</button></div><div id="faqs-list" class="entry-list compact"></div></div></section>
+      <section class="view" id="view-contact"><div class="section-toolbar"><div><span class="eyebrow">LET’S CONNECT</span><h2>Contact &amp; links</h2><p>Keep your contact information and social destinations up to date.</p></div></div><div id="contact-editor" class="editor-grid"></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">SOCIAL PROFILES</span><h3>Social links</h3></div><button class="button button-outline" data-add="contact.socials">＋ Add link</button></div><div id="socials-list" class="entry-list compact"></div></div><div class="panel-card collection-panel"><div class="panel-heading"><div><span class="eyebrow">FOOTER</span><h3>Closing details</h3></div></div><div id="footer-editor" class="editor-grid"></div></div></section>
+      <footer class="admin-footer"><span>ASHIM DESIGNS · ADMIN</span><span>Private content workspace</span></footer>
+    </section>
+  </div>
+  <dialog id="project-dialog" class="project-dialog"><form id="project-form" method="dialog"><div class="dialog-head"><div><span class="eyebrow">PROJECT DETAILS</span><h2 id="project-dialog-title">Add project</h2></div><button type="button" class="icon-button" data-close-dialog aria-label="Close">×</button></div><div id="project-fields" class="form-grid"></div><div class="dialog-actions"><button type="button" class="button button-quiet" data-close-dialog>Cancel</button><button type="submit" class="button button-primary">Save draft</button></div></form></dialog>
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>

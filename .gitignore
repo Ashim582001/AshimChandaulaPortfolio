@@ -1,0 +1,12 @@
+# Local Cloudflare development
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+
+# Dependencies
+node_modules/
+
+# Local environment files
+.env
+.env.*
+!.env.example

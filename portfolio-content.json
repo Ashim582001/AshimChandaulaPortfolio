@@ -1,0 +1,910 @@
+{
+  "meta": {
+    "title": "Ashim Designs | Freelance Graphic Designer",
+    "description": "Ashim Designs — professional YouTube thumbnail design."
+  },
+  "brand": {
+    "name": "Ashim",
+    "accent": "Designs",
+    "homeLabel": "Ashim Designs home"
+  },
+  "navigation": [
+    {
+      "id": "about",
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "id": "showcase",
+      "label": "Showcase",
+      "href": "#showcase"
+    },
+    {
+      "id": "testimonials",
+      "label": "Testimonials",
+      "href": "#testimonials"
+    },
+    {
+      "id": "faq",
+      "label": "FAQ",
+      "href": "#faq"
+    }
+  ],
+  "headerContact": {
+    "label": "Contact Me",
+    "href": "#contact"
+  },
+  "hero": {
+    "eyebrow": "Graphic Designer",
+    "title": "Ashim Designs",
+    "subtitle": "Freelance Graphic Designer & Visual Creative",
+    "primaryAction": {
+      "label": "View Portfolio",
+      "href": "#showcase"
+    },
+    "secondaryAction": {
+      "label": "Contact Me",
+      "href": "#contact"
+    }
+  },
+  "about": {
+    "eyebrow": " ABOUT ME",
+    "title": "Graphic Design for Creators",
+    "profileImage": "assets/ashim-profile.jpg",
+    "profileImageAlt": "Ashim, freelance graphic designer",
+    "badgeTitle": "Freelance Graphic Designer",
+    "badgeSubtitle": "Thumbnails, social & more",
+    "lead": {
+      "prefix": "Hi, I'm ",
+      "name": "Ashim",
+      "suffix": ", a freelance graphic designer creating scroll-stopping YouTube thumbnails and thoughtful visuals for creators and brands. From digital graphics to promotional artwork, I turn ideas into polished designs that stand out."
+    },
+    "paragraphs": [
+      {
+        "id": "about-paragraph-1",
+        "text": "I work across thumbnails, social media graphics, promotional artwork, and other digital design. Each project is shaped around its audience, purpose, and the personality of the creator or brand."
+      },
+      {
+        "id": "about-paragraph-2",
+        "text": "My process is collaborative and detail-focused: understand the brief, explore a strong visual direction, then refine the final design with you. For thumbnails, I focus on clarity and click-through potential; for every other graphic, I make sure it feels right for your brand."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": " WHY CHOOSE ME",
+    "title": "Why Me?",
+    "description": "A creator's success is my goal. See why creators choose me for their channels.",
+    "items": [
+      {
+        "id": "service-1",
+        "icon": "layers",
+        "title": "Versatile Graphic Design",
+        "description": "From YouTube thumbnails to social media graphics and promotional artwork, I create visuals tailored to each project."
+      },
+      {
+        "id": "service-2",
+        "icon": "target",
+        "title": "Design Made for Your Audience",
+        "description": "Strong visuals communicate quickly. I shape each design around the audience, message, and platform it needs to work on."
+      },
+      {
+        "id": "service-3",
+        "icon": "sparkle",
+        "title": "A Thoughtful Freelance Partner",
+        "description": "Clear communication, considered concepts, and careful finishing keep the process smooth from brief to delivery."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": " SHOWCASE",
+    "title": "My Recent Work",
+    "description": "A selection of thumbnails and creative graphics made for creators. Click any design to view it in detail.",
+    "tracks": [
+      {
+        "id": "gallery-one",
+        "row": 1,
+        "direction": "right",
+        "speed": "normal"
+      },
+      {
+        "id": "gallery-two",
+        "row": 2,
+        "direction": "left",
+        "speed": "normal"
+      },
+      {
+        "id": "gallery-three",
+        "row": 3,
+        "direction": "right",
+        "speed": "slower"
+      }
+    ],
+    "projects": [
+      {
+        "id": "doomed-01",
+        "title": "DOOMED",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample DOOMED thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 1,
+        "row": 1
+      },
+      {
+        "id": "apex-legends-02",
+        "title": "APEX LEGENDS",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample APEX LEGENDS thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 2,
+        "row": 1
+      },
+      {
+        "id": "subnautica-03",
+        "title": "SUBNAUTICA",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample SUBNAUTICA thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 3,
+        "row": 1
+      },
+      {
+        "id": "why-did-they-flee-04",
+        "title": "WHY DID THEY FLEE?",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample WHY DID THEY FLEE? thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 4,
+        "row": 1
+      },
+      {
+        "id": "devour-05",
+        "title": "DEVOUR",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1519608487953-e999c86e7455",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample DEVOUR thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 5,
+        "row": 1
+      },
+      {
+        "id": "black-flag-06",
+        "title": "BLACK FLAG",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample BLACK FLAG thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 6,
+        "row": 1
+      },
+      {
+        "id": "poppy-playtime-07",
+        "title": "POPPY PLAYTIME",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1593305841991-05c297ba4575",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample POPPY PLAYTIME thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 7,
+        "row": 1
+      },
+      {
+        "id": "escape-from-tarkov-08",
+        "title": "ESCAPE FROM TARKOV",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample ESCAPE FROM TARKOV thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 8,
+        "row": 2
+      },
+      {
+        "id": "wolverine-09",
+        "title": "WOLVERINE",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1535223289827-42f1e9919769",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample WOLVERINE thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 9,
+        "row": 2
+      },
+      {
+        "id": "gta-live-10",
+        "title": "GTA LIVE",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample GTA LIVE thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 10,
+        "row": 2
+      },
+      {
+        "id": "spider-man-11",
+        "title": "SPIDER-MAN",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1485846234645-a62644f84728",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample SPIDER-MAN thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 11,
+        "row": 2
+      },
+      {
+        "id": "granny-12",
+        "title": "GRANNY",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample GRANNY thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 12,
+        "row": 2
+      },
+      {
+        "id": "kailash-podcast-13",
+        "title": "KAILASH PODCAST",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample KAILASH PODCAST thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 13,
+        "row": 2
+      },
+      {
+        "id": "krishna-podcast-14",
+        "title": "KRISHNA PODCAST",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1516280440614-37939bbacd81",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample KRISHNA PODCAST thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 14,
+        "row": 2
+      },
+      {
+        "id": "onimusha-15",
+        "title": "ONIMUSHA",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1535223289827-42f1e9919769",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample ONIMUSHA thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 15,
+        "row": 3
+      },
+      {
+        "id": "granny-hot-air-16",
+        "title": "GRANNY: HOT AIR",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample GRANNY: HOT AIR thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 16,
+        "row": 3
+      },
+      {
+        "id": "the-cjp-stroke-17",
+        "title": "THE CJP STROKE",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample THE CJP STROKE thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 17,
+        "row": 3
+      },
+      {
+        "id": "war-dogs-18",
+        "title": "WAR DOGS",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample WAR DOGS thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 18,
+        "row": 3
+      },
+      {
+        "id": "the-documentary-19",
+        "title": "THE DOCUMENTARY",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1485846234645-a62644f84728",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample THE DOCUMENTARY thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 19,
+        "row": 3
+      },
+      {
+        "id": "nokia-story-20",
+        "title": "NOKIA STORY",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample NOKIA STORY thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 20,
+        "row": 3
+      },
+      {
+        "id": "wolverine-21",
+        "title": "WOLVERINE",
+        "shortDescription": "",
+        "description": "",
+        "category": "CTR CONCEPT",
+        "date": "",
+        "role": "",
+        "tools": [],
+        "technologies": [],
+        "objective": "",
+        "process": "",
+        "designSystem": "",
+        "coverImage": {
+          "path": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+          "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
+          "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
+          "alt": "Sample WOLVERINE thumbnail placeholder"
+        },
+        "galleryImages": [],
+        "links": {
+          "website": "",
+          "behance": "",
+          "instagram": ""
+        },
+        "featured": false,
+        "published": true,
+        "order": 21,
+        "row": 3
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": " TESTIMONIALS",
+    "title": "What Clients Say",
+    "description": "Proof of impact, straight from our creators.",
+    "items": [
+      {
+        "id": "testimonial-1",
+        "name": "Sikhwarrior",
+        "role": "YouTube Creator",
+        "text": "Great concepts and execution!!. Been working with him for 4 months now , never disappoints.",
+        "stars": 5,
+        "image": {
+          "path": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+          "query": "?auto=format&fit=crop&w=120&h=120&q=75",
+          "alt": ""
+        }
+      },
+      {
+        "id": "testimonial-2",
+        "name": "The Real Scope",
+        "role": "Podcast Creator",
+        "text": "The thumbnail looks amazing! The colors, lighting, and framing fit the podcast’s vibe perfectly. It is clean, punchy, and instantly grabs attention. Really solid effort on this one great job.",
+        "stars": 5,
+        "image": {
+          "path": "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
+          "query": "?auto=format&fit=crop&w=120&h=120&q=75",
+          "alt": ""
+        }
+      },
+      {
+        "id": "testimonial-3",
+        "name": "Kakuxyt Gaming",
+        "role": "Gaming Creator",
+        "text": "The thumbnails look amazing , color , composition , lighting and how everything comes together , definitely working with him again.",
+        "stars": 5,
+        "image": {
+          "path": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d",
+          "query": "?auto=format&fit=crop&w=120&h=120&q=75",
+          "alt": ""
+        }
+      },
+      {
+        "id": "testimonial-4",
+        "name": "ThinByteGamer",
+        "role": "Gaming Creator",
+        "text": "awesome thumbnail! worth every money . Looks clean and scary at the same time , will recommend him for sure.",
+        "stars": 5,
+        "image": {
+          "path": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+          "query": "?auto=format&fit=crop&w=120&h=120&q=75",
+          "alt": ""
+        }
+      },
+      {
+        "id": "testimonial-5",
+        "name": "Smiky Playz",
+        "role": "YouTube Creator",
+        "text": "Bro Your Thumbnails Are Great And Awesome. Also Work Delivered On Time ❤️",
+        "stars": 5,
+        "image": {
+          "path": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce",
+          "query": "?auto=format&fit=crop&w=120&h=120&q=75",
+          "alt": ""
+        }
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": " FAQ",
+    "title": "Frequently Asked Questions",
+    "description": "Got questions? Everything you need to know about working together.",
+    "items": [
+      {
+        "id": "faq-1",
+        "question": "How much time do you take to deliver a thumbnail?",
+        "answer": "Usually, I take around 24–48 hours to deliver a thumbnail, depending on the complexity of the project."
+      },
+      {
+        "id": "faq-2",
+        "question": "What software do you use?",
+        "answer": "Adobe Photoshop is my primary software. I also use AI tools like Google Labs Flow, Magnific, ChatGPT, and Gemini whenever they help improve the creative process."
+      },
+      {
+        "id": "faq-3",
+        "question": "What is your thumbnail design process?",
+        "answer": "First, I understand the video topic, description, and what happens in the video. Then I work on the concept and, when needed, create a rough sketch. I discuss the idea with the client, and once it’s approved, I start designing the final thumbnail."
+      },
+      {
+        "id": "faq-4",
+        "question": "Do you provide revisions?",
+        "answer": "Yes, revisions are included to make sure the final thumbnail matches the agreed concept and direction."
+      },
+      {
+        "id": "faq-5",
+        "question": "Can you create a completely new thumbnail concept for my video?",
+        "answer": "Yes. I can develop a concept from scratch based on your video, target audience, and the kind of visual direction you want."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "CONTACT",
+    "title": "Let's Work Together",
+    "description": "Need a thumbnail, social graphic, or other visual design? Let's create something that fits your idea and stands out.",
+    "email": "ashim.designs26@gmail.com",
+    "phone": "",
+    "location": "",
+    "socials": [
+      {
+        "id": "instagram",
+        "key": "instagram",
+        "label": "Instagram",
+        "display": "@_clutch__editz_",
+        "href": "https://www.instagram.com/_clutch__editz_?igsh=aDF2ZHcyaHByeG9z"
+      },
+      {
+        "id": "youtube",
+        "key": "youtube",
+        "label": "YouTube",
+        "display": "@ashimdesigns26",
+        "href": "https://www.youtube.com/@ashimdesigns26"
+      },
+      {
+        "id": "discord",
+        "key": "discord",
+        "label": "Discord",
+        "display": "Join Server",
+        "href": "https://discord.gg/8PhKntrGrY"
+      },
+      {
+        "id": "email",
+        "key": "email",
+        "label": "Email",
+        "display": "ashim.designs26@gmail.com",
+        "href": "mailto:ashim.designs26@gmail.com"
+      },
+      {
+        "id": "fiverr",
+        "key": "fiverr",
+        "label": "Fiverr",
+        "display": "Order on Fiverr",
+        "href": "https://www.fiverr.com/ashim_trivedi1/design-premium-professional-viral-youtube-thumbnails"
+      }
+    ],
+    "resume": {
+      "path": "",
+      "label": "Download resume"
+    }
+  },
+  "footer": {
+    "brand": "Ashim Designs",
+    "tagline": "FREELANCE GRAPHIC DESIGNER · THUMBNAILS & CREATIVE WORK",
+    "backToTop": "↑   Back to top",
+    "copyright": "© 2026 Ashim Designs. All Rights Reserved."
+  },
+  "schemaVersion": 2
+}
