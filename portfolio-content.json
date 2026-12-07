@@ -343,10 +343,10 @@
       },
       {
         "id": "poppy-playtime-07",
-        "title": "POPPY PLAYTIME",
+        "title": "Beauty",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -355,12 +355,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1593305841991-05c297ba4575",
+          "path": "assets/uploads/projects/poppy-playtime-07/cover-c4fb7b1dd3c1cb2aeb7c.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample POPPY PLAYTIME thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "poppy-playtime-07-c4fb7b1dd3c1-eziygebe",
+            "path": "assets/uploads/projects/poppy-playtime-07/gallery-c4fb7b1dd3c1-c4fb7b1dd3c1cb2aeb7c.jpg",
+            "alt": "Beauty gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -369,14 +375,14 @@
         "featured": false,
         "published": true,
         "order": 7,
-        "row": 1
+        "row": 2
       },
       {
         "id": "escape-from-tarkov-08",
-        "title": "ESCAPE FROM TARKOV",
+        "title": "Coming soon",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -385,12 +391,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+          "path": "assets/uploads/projects/escape-from-tarkov-08/cover-3e806ddf76665d0cff47.jpeg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample ESCAPE FROM TARKOV thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "escape-from-tarkov-08-3e806ddf7666-r048u18o",
+            "path": "assets/uploads/projects/escape-from-tarkov-08/gallery-3e806ddf7666-3e806ddf76665d0cff47.jpeg",
+            "alt": "Coming soon gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -403,10 +415,10 @@
       },
       {
         "id": "wolverine-09",
-        "title": "WOLVERINE",
+        "title": "Football",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -415,12 +427,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1535223289827-42f1e9919769",
+          "path": "assets/uploads/projects/wolverine-09/cover-fdc2923e3db9d159190e.png",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample WOLVERINE thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "wolverine-09-fdc2923e3db9-4-pl0kat",
+            "path": "assets/uploads/projects/wolverine-09/gallery-fdc2923e3db9-fdc2923e3db9d159190e.png",
+            "alt": "Football gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -433,10 +451,10 @@
       },
       {
         "id": "gta-live-10",
-        "title": "GTA LIVE",
+        "title": "MatchDay",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -445,12 +463,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+          "path": "assets/uploads/projects/gta-live-10/cover-025c2a23462db13a68c9.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample GTA LIVE thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "gta-live-10-025c2a23462d-7gqcvqzk",
+            "path": "assets/uploads/projects/gta-live-10/gallery-025c2a23462d-025c2a23462db13a68c9.jpg",
+            "alt": "MatchDay gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -463,10 +487,10 @@
       },
       {
         "id": "spider-man-11",
-        "title": "SPIDER-MAN",
+        "title": "Skin Care",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -475,12 +499,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1485846234645-a62644f84728",
+          "path": "assets/uploads/projects/spider-man-11/cover-e4452d4fe6d650aee13c.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample SPIDER-MAN thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "spider-man-11-e4452d4fe6d6-kuqn4aix",
+            "path": "assets/uploads/projects/spider-man-11/gallery-e4452d4fe6d6-e4452d4fe6d650aee13c.jpg",
+            "alt": "Skin Care gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -493,10 +523,10 @@
       },
       {
         "id": "granny-12",
-        "title": "GRANNY",
+        "title": "AI/ML and Cyber Security Workshop",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -505,12 +535,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8",
+          "path": "assets/uploads/projects/granny-12/cover-42601c0e4cea5e477391.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample GRANNY thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "granny-12-42601c0e4cea-cn9prkbs",
+            "path": "assets/uploads/projects/granny-12/gallery-42601c0e4cea-42601c0e4cea5e477391.jpg",
+            "alt": "AI/ML and Cyber Security Workshop gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -523,10 +559,10 @@
       },
       {
         "id": "kailash-podcast-13",
-        "title": "KAILASH PODCAST",
+        "title": "Coming Soon",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -535,12 +571,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618",
+          "path": "assets/uploads/projects/kailash-podcast-13/cover-3d59a3c6bd7dc97e7608.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample KAILASH PODCAST thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "kailash-podcast-13-3d59a3c6bd7d-j2jxcv4r",
+            "path": "assets/uploads/projects/kailash-podcast-13/gallery-3d59a3c6bd7d-3d59a3c6bd7dc97e7608.jpg",
+            "alt": "Coming Soon gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -553,10 +595,10 @@
       },
       {
         "id": "krishna-podcast-14",
-        "title": "KRISHNA PODCAST",
+        "title": "Beauty Promotion",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -565,12 +607,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1516280440614-37939bbacd81",
+          "path": "assets/uploads/projects/krishna-podcast-14/cover-e604fc733fb58c250d3a.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample KRISHNA PODCAST thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "krishna-podcast-14-e604fc733fb5-ryis3srf",
+            "path": "assets/uploads/projects/krishna-podcast-14/gallery-e604fc733fb5-e604fc733fb58c250d3a.jpg",
+            "alt": "Beauty Promotion gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
