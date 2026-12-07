@@ -55,7 +55,7 @@
     "badgeTitle": "Freelance Graphic Designer",
     "badgeSubtitle": "Thumbnails, social & more",
     "lead": {
-      "prefix": "Hello",
+      "prefix": "Hello, I'm",
       "name": "Ashim",
       "suffix": ", a freelance graphic designer creating scroll-stopping YouTube thumbnails and thoughtful visuals for creators and brands. From digital graphics to promotional artwork, I turn ideas into polished designs that stand out."
     },
@@ -163,10 +163,10 @@
       },
       {
         "id": "apex-legends-02",
-        "title": "APEX LEGENDS",
+        "title": "पशुपक्तिनाथका लुकेका देविीदेविक्तिा र रहस्यमय कथाहरू",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -175,14 +175,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+          "path": "assets/uploads/projects/apex-legends-02/cover-1c26e19d2b4f6486b571.jpeg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
           "alt": "Sample APEX LEGENDS thumbnail placeholder"
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "apex-legends-02-1c26e19d2b4f-rvaqjpuf",
+            "path": "assets/uploads/projects/apex-legends-02/gallery-1c26e19d2b4f-1c26e19d2b4f6486b571.jpeg",
+            "alt": "पशुपक्तिनाथका लुकेका देविीदेविक्तिा र रहस्यमय कथाहरू gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=diNJsbzzPRY&list=PL0dHRQbCQHJ1sYunJnj5nZjLFkeJYaoiY&index=5",
           "behance": "",
           "instagram": ""
         },
@@ -193,10 +199,10 @@
       },
       {
         "id": "subnautica-03",
-        "title": "SUBNAUTICA",
-        "shortDescription": "",
+        "title": "पशुपक्तिनाथका लुकेका देविीदेविक्तिा र रहस्यमय कथाहरू",
+        "shortDescription": "पशुपक्तिनाथका लुकेका देविीदेविक्तिा र रहस्यमय कथाहरू",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -205,14 +211,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8",
+          "path": "assets/uploads/projects/subnautica-03/cover-ad04e1f7777eaf7dd172.jpeg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
           "alt": "Sample SUBNAUTICA thumbnail placeholder"
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "subnautica-03-ad04e1f7777e-um0jvtuy",
+            "path": "assets/uploads/projects/subnautica-03/gallery-ad04e1f7777e-ad04e1f7777eaf7dd172.jpeg",
+            "alt": "पशुपक्तिनाथका लुकेका देविीदेविक्तिा र रहस्यमय कथाहरू gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=diNJsbzzPRY&list=PL0dHRQbCQHJ1sYunJnj5nZjLFkeJYaoiY&index=5",
           "behance": "",
           "instagram": ""
         },
@@ -223,10 +235,10 @@
       },
       {
         "id": "why-did-they-flee-04",
-        "title": "WHY DID THEY FLEE?",
-        "shortDescription": "",
+        "title": "Why Is Nepal Still Struggling Economically?",
+        "shortDescription": "Why Is Nepal Still Struggling Economically?",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -235,12 +247,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23",
+          "path": "assets/uploads/projects/why-did-they-flee-04/cover-657013cb3918f932cb60.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample WHY DID THEY FLEE? thumbnail placeholder"
+          "alt": "Why Is Nepal Still Struggling Economically?"
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "why-did-they-flee-04-657013cb3918-7kv-k26f",
+            "path": "assets/uploads/projects/why-did-they-flee-04/gallery-657013cb3918-657013cb3918f932cb60.jpg",
+            "alt": "Why Is Nepal Still Struggling Economically? gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -253,10 +271,10 @@
       },
       {
         "id": "devour-05",
-        "title": "DEVOUR",
-        "shortDescription": "",
+        "title": "Is Nepal Ready for the Next Crisis? | Prem Singh Basnyat | Sushant Pradhan Podcast",
+        "shortDescription": "Is Nepal Ready for the Next Crisis?",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -265,12 +283,18 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1519608487953-e999c86e7455",
+          "path": "assets/uploads/projects/devour-05/cover-02b270837685e0e4e3a6.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample DEVOUR thumbnail placeholder"
+          "alt": "Is Nepal Ready for the Next Crisis? | Prem Singh Basnyat | Sushant Pradhan Podcast"
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "devour-05-02b270837685-0flvzizg",
+            "path": "assets/uploads/projects/devour-05/gallery-02b270837685-02b270837685e0e4e3a6.jpg",
+            "alt": "Is Nepal Ready for the Next Crisis? | Prem Singh Basnyat | Sushant Pradhan Podcast gallery image"
+          }
+        ],
         "links": {
           "website": "",
           "behance": "",
@@ -283,10 +307,10 @@
       },
       {
         "id": "black-flag-06",
-        "title": "BLACK FLAG",
+        "title": "The Untold Story of Jaya Prithvi Bahadur Singh |The Man Who Changed Bajhang & Nepal's History",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "",
         "date": "",
         "role": "",
         "tools": [],
@@ -295,14 +319,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+          "path": "assets/uploads/projects/black-flag-06/cover-ae33a561a4ae5278c252.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample BLACK FLAG thumbnail placeholder"
+          "alt": "The Untold Story of Jaya Prithvi Bahadur Singh |The Man Who Changed Bajhang & Nepal's History"
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "black-flag-06-ae33a561a4ae-rzdrdjk8",
+            "path": "assets/uploads/projects/black-flag-06/gallery-ae33a561a4ae-ae33a561a4ae5278c252.jpg",
+            "alt": "The Untold Story of Jaya Prithvi Bahadur Singh |The Man Who Changed Bajhang & Nepal's History gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=xWv3feJScrU&list=PL0dHRQbCQHJ1sYunJnj5nZjLFkeJYaoiY&index=47",
           "behance": "",
           "instagram": ""
         },
