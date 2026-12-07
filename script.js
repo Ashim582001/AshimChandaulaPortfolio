@@ -233,8 +233,6 @@ function paintLightboxImage() {
   if (activeProject.description) { const description = document.createElement("span"); description.textContent = ` ${activeProject.description}`; caption.append(description); }
   const links = Object.entries(activeProject.links || {}).filter(([, href]) => href && /^https:\/\//i.test(href));
   links.forEach(([name, href]) => { const link = document.createElement("a"); link.href = href; link.target = "_blank"; link.rel = "noreferrer"; link.textContent = ` ${name[0].toUpperCase() + name.slice(1)} ↗`; caption.append(link); });
-  lightbox.querySelector(".lightbox-prev")?.toggleAttribute("hidden", images.length < 2);
-  lightbox.querySelector(".lightbox-next")?.toggleAttribute("hidden", images.length < 2);
   lightbox.querySelector(".lightbox-project-prev")?.toggleAttribute("hidden", publishedProjects.length < 2);
   lightbox.querySelector(".lightbox-project-next")?.toggleAttribute("hidden", publishedProjects.length < 2);
 }
@@ -316,8 +314,6 @@ function initializeInteractions() {
   lightbox?.querySelector(".lightbox-project-prev")?.addEventListener("click", () => openAdjacentProject(-1));
   lightbox?.querySelector(".lightbox-project-next")?.addEventListener("click", () => openAdjacentProject(1));
   initializeGalleryDragging();
-  lightbox?.querySelector(".lightbox-prev")?.addEventListener("click", () => { const length = projectImages(activeProject).length; if (length) { activeImageIndex = (activeImageIndex - 1 + length) % length; paintLightboxImage(); } });
-  lightbox?.querySelector(".lightbox-next")?.addEventListener("click", () => { const length = projectImages(activeProject).length; if (length) { activeImageIndex = (activeImageIndex + 1) % length; paintLightboxImage(); } });
   lightbox?.addEventListener("click", (event) => { if (event.target === lightbox) closeLightbox(); });
   document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeLightbox(); });
   revealObserver = new IntersectionObserver((entries) => entries.forEach((entry) => {
