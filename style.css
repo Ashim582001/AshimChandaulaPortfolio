@@ -17,3 +17,19 @@
 @media(min-width:768px){.header-pill{max-width:1024px;min-height:74px;gap:27px;padding:0 24px}.brand-icon{width:40px;height:40px;border-radius:12px}.brand-icon svg{width:20px}.brand-name{font-size:19px}.header-pill .nav{font-size:14px;gap:30px}.header-contact{height:40px;padding:0 20px;font-size:12px}.contact-container{max-width:1024px}.social-grid{gap:24px}.social-card{min-height:222px;padding:32px}.social-card .social-icon{width:56px;height:56px;border-radius:17px}.social-icon svg{width:25px;height:25px}.social-card>span:nth-child(2){margin-top:26px}.social-card small{font-size:12px}.social-card strong{font-size:21px}}
 .hero-frame-overlay{inset:auto;top:0;left:0;right:auto;bottom:auto;width:0%;height:0%;animation:frameBoxSpring 1s cubic-bezier(.2,1,.2,1) .02s forwards}.frame-stroke{inset:0;clip-path:none;animation:none}.frame-handle{opacity:1;transform:none;animation:none}.frame-handle.top-right{animation:none}.frame-handle.bottom-left{animation:none}.frame-handle.bottom-right{animation:none}@keyframes frameBoxSpring{from{width:0%;height:0%}to{width:100%;height:100%}}@media(prefers-reduced-motion:reduce){.hero-frame-overlay{width:100%;height:100%;animation:none}}
 .brand-icon:before{content:"";position:absolute;right:-6px;top:-6px;width:14px;height:14px;border-radius:50%;background:rgba(239,68,68,.72);animation:logoDotPulse 1s cubic-bezier(0,0,.2,1) infinite}.brand-icon:after{z-index:1}@keyframes logoDotPulse{75%,100%{transform:scale(2);opacity:0}}
+/* Keep the moving rows on their original 16:9 height while cards follow each image's natural ratio. */
+.gallery-row{height:184px}
+.gallery-track{height:100%;align-items:center}
+.gallery-card{width:fit-content;height:fit-content;aspect-ratio:auto;max-width:320px;max-height:180px}
+.gallery-card img{display:block;width:auto;height:auto;max-width:316px;max-height:176px;object-fit:contain}
+.gallery-card:hover img{transform:none}
+@media(min-width:640px){.gallery-row{height:240px}.gallery-card{max-width:420px;max-height:236px}.gallery-card img{max-width:416px;max-height:232px}}
+@media(min-width:768px){.gallery-row{height:285px}.gallery-card{max-width:500px;max-height:281px}.gallery-card img{max-width:496px;max-height:277px}}
+@media(min-width:1024px){.gallery-row{height:313px}.gallery-card{max-width:550px;max-height:309px}.gallery-card img{max-width:546px;max-height:305px}}
+@media(max-width:767px){.gallery-row{height:184px}.gallery-card{max-width:320px;max-height:180px}.gallery-card img{max-width:316px;max-height:176px}}
+
+.gallery-row{touch-action:pan-y;cursor:grab}
+.gallery-row.is-dragging{cursor:grabbing;user-select:none}
+.gallery-row.is-dragging .gallery-track{animation-play-state:paused!important}
+.lightbox-project-nav{display:flex;justify-content:center;gap:12px;margin-top:12px}
+.lightbox .lightbox-project-nav button{position:static;width:38px;height:34px;padding:0;border-radius:999px;font-size:18px}

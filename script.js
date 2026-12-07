@@ -1,6 +1,9 @@
 const lightbox = document.querySelector("#lightbox");
 let activeProject = null;
 let activeImageIndex = 0;
+let publishedProjects = [];
+let activeGalleryDrag = null;
+let suppressGalleryClick = false;
 let revealObserver = null;
 
 function text(selector, value) {
@@ -113,6 +116,7 @@ function renderGallery(data) {
   text("#showcase .section-heading h2", data.showcase.title);
   text("#showcase .section-heading > p", data.showcase.description);
   const projects = data.showcase.projects.filter((item) => item.published).slice().sort((a, b) => a.order - b.order);
+  publishedProjects = projects;
   data.showcase.tracks.forEach((trackInfo) => {
     const track = document.getElementById(trackInfo.id);
     if (!track) return;
@@ -122,7 +126,7 @@ function renderGallery(data) {
       row.forEach((project) => {
         const card = document.createElement("button"); card.type = "button"; card.className = "gallery-card";
         card.setAttribute("aria-label", `View project: ${project.title}`);
-        const image = document.createElement("img"); image.src = safeImageUrl(project.coverImage); image.alt = project.coverImage.alt || project.title; image.loading = "lazy";
+        const image = document.createElement("img"); image.src = safeImageUrl(project.coverImage); image.alt = project.coverImage.alt || project.title; image.loading = "lazy"; image.draggable = false;
         const caption = document.createElement("span"); caption.className = "gallery-caption";
         const title = document.createElement("span"); title.textContent = project.title;
         const category = document.createElement("small"); category.textContent = project.category;
@@ -231,6 +235,8 @@ function paintLightboxImage() {
   links.forEach(([name, href]) => { const link = document.createElement("a"); link.href = href; link.target = "_blank"; link.rel = "noreferrer"; link.textContent = ` ${name[0].toUpperCase() + name.slice(1)} ↗`; caption.append(link); });
   lightbox.querySelector(".lightbox-prev")?.toggleAttribute("hidden", images.length < 2);
   lightbox.querySelector(".lightbox-next")?.toggleAttribute("hidden", images.length < 2);
+  lightbox.querySelector(".lightbox-project-prev")?.toggleAttribute("hidden", publishedProjects.length < 2);
+  lightbox.querySelector(".lightbox-project-next")?.toggleAttribute("hidden", publishedProjects.length < 2);
 }
 
 function openProject(project) {
@@ -242,10 +248,74 @@ function closeLightbox() {
   lightbox.classList.remove("open"); lightbox.setAttribute("aria-hidden", "true"); document.body.style.overflow = ""; activeProject = null;
 }
 
+function openAdjacentProject(direction) {
+  if (!activeProject || publishedProjects.length < 2) return;
+  const currentIndex = publishedProjects.findIndex((project) => project.id === activeProject.id);
+  if (currentIndex < 0) return;
+  const nextIndex = (currentIndex + direction + publishedProjects.length) % publishedProjects.length;
+  openProject(publishedProjects[nextIndex]);
+}
+
+function initializeGalleryDragging() {
+  document.addEventListener("pointerdown", (event) => {
+    const row = event.target.closest(".gallery-row");
+    if (!row || event.isPrimary === false || (event.pointerType === "mouse" && event.button !== 0)) return;
+    activeGalleryDrag = { row, track: row.querySelector(".gallery-track"), pointerId: event.pointerId, startX: event.clientX, dragging: false };
+  }, true);
+
+  document.addEventListener("pointermove", (event) => {
+    const drag = activeGalleryDrag;
+    if (!drag || drag.pointerId !== event.pointerId || !drag.track) return;
+    const deltaX = event.clientX - drag.startX;
+    if (!drag.dragging && Math.abs(deltaX) < 8) return;
+    if (!drag.dragging) {
+      drag.dragging = true;
+      drag.row.classList.add("is-dragging");
+      drag.cycleWidth = drag.track.scrollWidth / 3;
+      drag.reverse = drag.track.classList.contains("scroll-right") ? -1 : 1;
+      drag.animations = drag.track.getAnimations().map((animation) => ({
+        animation,
+        startTime: Number(animation.currentTime) || 0,
+        duration: Number(animation.effect?.getTiming().duration),
+      })).filter((item) => Number.isFinite(item.duration) && item.duration > 0);
+      drag.animations.forEach(({ animation }) => animation.pause());
+    }
+    event.preventDefault();
+    if (!drag.cycleWidth) return;
+    drag.animations.forEach(({ animation, startTime, duration }) => {
+      const elapsed = startTime + deltaX * duration / drag.cycleWidth * drag.reverse;
+      animation.currentTime = ((elapsed % duration) + duration) % duration;
+    });
+  }, { passive: false });
+
+  const finishDrag = (event) => {
+    const drag = activeGalleryDrag;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    activeGalleryDrag = null;
+    drag.row.classList.remove("is-dragging");
+    if (drag.dragging) {
+      suppressGalleryClick = true;
+      drag.animations.forEach(({ animation }) => animation.play());
+      window.setTimeout(() => { suppressGalleryClick = false; }, 0);
+    }
+  };
+  document.addEventListener("pointerup", finishDrag);
+  document.addEventListener("pointercancel", finishDrag);
+  document.addEventListener("click", (event) => {
+    if (!suppressGalleryClick || !event.target.closest(".gallery-card")) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    suppressGalleryClick = false;
+  }, true);
+}
+
 function initializeInteractions() {
   const menu = document.querySelector(".menu-button"); const nav = document.querySelector(".nav");
   menu?.addEventListener("click", () => { const open = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", String(open)); });
   lightbox?.querySelector(".lightbox-close")?.addEventListener("click", closeLightbox);
+  lightbox?.querySelector(".lightbox-project-prev")?.addEventListener("click", () => openAdjacentProject(-1));
+  lightbox?.querySelector(".lightbox-project-next")?.addEventListener("click", () => openAdjacentProject(1));
+  initializeGalleryDragging();
   lightbox?.querySelector(".lightbox-prev")?.addEventListener("click", () => { const length = projectImages(activeProject).length; if (length) { activeImageIndex = (activeImageIndex - 1 + length) % length; paintLightboxImage(); } });
   lightbox?.querySelector(".lightbox-next")?.addEventListener("click", () => { const length = projectImages(activeProject).length; if (length) { activeImageIndex = (activeImageIndex + 1) % length; paintLightboxImage(); } });
   lightbox?.addEventListener("click", (event) => { if (event.target === lightbox) closeLightbox(); });

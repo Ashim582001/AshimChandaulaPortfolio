@@ -140,6 +140,7 @@ test("profile, resume, and multiple gallery images map into managed folders", as
   t.after(() => { globalThis.fetch = fixture.originalFetch; });
   const content = structuredClone(contentFixture);
   const project = content.showcase.projects[0];
+  project.galleryImages = [];
   const response = await requestPublish(fixture, content, [
     { key: "profile", target: "profile" },
     { key: "resume", target: "resume", bytes: pdf, type: "application/pdf", name: "ashim-resume.pdf" },
