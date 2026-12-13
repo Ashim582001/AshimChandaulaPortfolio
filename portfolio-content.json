@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Ashim Designs | Freelance Graphic Designer",
+    "title": "ChandU Designs | Freelance Graphic Designer",
     "description": "Ashim Designs — professional YouTube thumbnail design."
   },
   "brand": {
@@ -36,8 +36,8 @@
   },
   "hero": {
     "eyebrow": "Graphic Designer",
-    "title": "Ashim Designs",
-    "subtitle": "Freelance Graphic Designer & Visual Creative",
+    "title": "ChandU Designs",
+    "subtitle": "Freelance Graphic Designer & Thumbnail Designer",
     "primaryAction": {
       "label": "View Portfolio",
       "href": "#showcase"
@@ -51,22 +51,22 @@
     "eyebrow": "MYSELF",
     "title": "Graphic Design for Creators",
     "profileImage": "assets/uploads/profile/profile-3922189393d3b49f7d19.jpg",
-    "profileImageAlt": "Ashim, freelance graphic designer",
-    "badgeTitle": "Freelance Graphic Designer",
+    "profileImageAlt": "Ashim Chandaula, freelance graphic designer",
+    "badgeTitle": "Graphic Designer",
     "badgeSubtitle": "Thumbnails, social & more",
     "lead": {
       "prefix": "Hello, I'm",
       "name": "Ashim",
-      "suffix": ", a freelance graphic designer creating scroll-stopping YouTube thumbnails and thoughtful visuals for creators and brands. From digital graphics to promotional artwork, I turn ideas into polished designs that stand out."
+      "suffix": ", a graphic designer with over 4 years of experience bringing ideas to life through design. I enjoy creating visuals that not only look good but also connect with people. Whether it's a YouTube thumbnail, a brand identity, or a digital graphic, I love finding creative ways to make every design stand out."
     },
     "paragraphs": [
       {
         "id": "about-paragraph-1",
-        "text": "I work across thumbnails, social media graphics, promotional artwork, and other digital design. Each project is shaped around its audience, purpose, and the personality of the creator or brand."
+        "text": "I work on a range of projects, including YouTube thumbnails, social media graphics, logos, promotional designs, and UI/UX. I mainly use Adobe Photoshop and Illustrator, and I'm always exploring new ideas, techniques, and tools to improve my work."
       },
       {
         "id": "about-paragraph-2",
-        "text": "My process is collaborative and detail-focused: understand the brief, explore a strong visual direction, then refine the final design with you. For thumbnails, I focus on clarity and click-through potential; for every other graphic, I make sure it feels right for your brand."
+        "text": "For me, good design starts with understanding the idea behind it. I like experimenting with different styles, paying attention to the little details, and working closely with people to bring their vision to life. I'm always open to learning something new and enjoy being part of a team where creativity and collaboration go hand in hand."
       }
     ]
   },
