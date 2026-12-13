@@ -71,27 +71,27 @@
     ]
   },
   "services": {
-    "eyebrow": " WHY CHOOSE ME",
-    "title": "Why Me?",
-    "description": "A creator's success is my goal. See why creators choose me for their channels.",
+    "eyebrow": "WHY CHOOSE ME",
+    "title": "Why Work With Me?",
+    "description": "Good design is more than looking good. It's about communicating the right message and making people stop and notice.",
     "items": [
       {
         "id": "service-1",
         "icon": "layers",
-        "title": "Versatile Graphic Design",
-        "description": "From YouTube thumbnails to social media graphics and promotional artwork, I create visuals tailored to each project."
+        "title": "Versatile Creative Designer",
+        "description": "From YouTube thumbnails and social media graphics to branding, logos, and UI/UX, I enjoy working across different types of design and bringing fresh ideas to every project."
       },
       {
         "id": "service-2",
         "icon": "target",
-        "title": "Design Made for Your Audience",
-        "description": "Strong visuals communicate quickly. I shape each design around the audience, message, and platform it needs to work on."
+        "title": "Design That Connects With People",
+        "description": "I believe every design has a purpose. I focus on the audience, message, and platform to create visuals that grab attention, communicate clearly, and leave an impression."
       },
       {
         "id": "service-3",
         "icon": "sparkle",
-        "title": "A Thoughtful Freelance Partner",
-        "description": "Clear communication, considered concepts, and careful finishing keep the process smooth from brief to delivery."
+        "title": "Creative, Reliable & Easy to Work With",
+        "description": "I value good communication, teamwork, and attention to detail. I enjoy sharing ideas, listening to feedback, and working together to turn a vision into something meaningful."
       }
     ]
   },
@@ -848,24 +848,24 @@
     "items": [
       {
         "id": "testimonial-1",
-        "name": "Sikhwarrior",
+        "name": "“One of the best in the game. Best thumbnails, great ideas and always timely delivery. Also very flexible to work with!!“",
         "role": "YouTube Creator",
         "text": "Great concepts and execution!!. Been working with him for 4 months now , never disappoints.",
         "stars": 5,
         "image": {
-          "path": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+          "path": "https://yt3.ggpht.com/Zxm3IgngJrkWGBzrYqIjUA5_fq8a4tABP3-L8hSbp2EcRdIQD4PWkFm_OednCji-NGs3okuS=s176-c-k-c0x00ffffff-no-rj-mo",
           "query": "?auto=format&fit=crop&w=120&h=120&q=75",
           "alt": ""
         }
       },
       {
         "id": "testimonial-2",
-        "name": "The Real Scope",
+        "name": "Sahat Kasa",
         "role": "Podcast Creator",
-        "text": "The thumbnail looks amazing! The colors, lighting, and framing fit the podcast’s vibe perfectly. It is clean, punchy, and instantly grabs attention. Really solid effort on this one great job.",
+        "text": "“Ashim is one of the best editors I’ve had the pleasure of working with. He is reliable, fast, and highly skilled. His graphics and overall editing quality stand out, especially compared to the current industry standards in Nepal. I would confidently recommend him to anyone looking for a talented and dependable editor.“",
         "stars": 5,
         "image": {
-          "path": "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
+          "path": "https://yt3.ggpht.com/aCJ8U-C2OQAtW6rbWx4z9OfRo7qvMqBT8ZQv-ZqhlXkfQ4Esr2ew9FusqSRAsEK2nJ8CYc5y=s176-c-k-c0x00ffffff-no-rj-mo",
           "query": "?auto=format&fit=crop&w=120&h=120&q=75",
           "alt": ""
         }
