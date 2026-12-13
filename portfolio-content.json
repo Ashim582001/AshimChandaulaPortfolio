@@ -37,7 +37,7 @@
   "hero": {
     "eyebrow": "Graphic Designer",
     "title": "ChandU Designs",
-    "subtitle": "Freelance Graphic Designer & Thumbnail Designer",
+    "subtitle": "Graphic Designer & Thumbnail Designer",
     "primaryAction": {
       "label": "View Portfolio",
       "href": "#showcase"
@@ -50,8 +50,8 @@
   "about": {
     "eyebrow": "MYSELF",
     "title": "Graphic Design for Creators",
-    "profileImage": "assets/uploads/profile/profile-3922189393d3b49f7d19.jpg",
-    "profileImageAlt": "Ashim Chandaula, freelance graphic designer",
+    "profileImage": "assets/uploads/profile/profile-ef813f92bf1bb116b5e4.webp",
+    "profileImageAlt": "Ashim Chandaula, graphic designer",
     "badgeTitle": "Graphic Designer",
     "badgeSubtitle": "Thumbnails, social & more",
     "lead": {
