@@ -944,56 +944,35 @@
     "eyebrow": "CONTACT",
     "title": "Let's Work Together",
     "description": "Need a thumbnail, social graphic, or other visual design? Let's create something that fits your idea and stands out.",
-    "email": "ashim.designs26@gmail.com",
-    "phone": "",
-    "location": "",
+    "email": "chandaulaashim@gmail.com",
+    "phone": "+977 9843688215",
+    "location": "Imadol, Lalitpur, Nepal",
     "socials": [
       {
         "id": "instagram",
         "key": "instagram",
         "label": "Instagram",
-        "display": "@_clutch__editz_",
-        "href": "https://www.instagram.com/_clutch__editz_?igsh=aDF2ZHcyaHByeG9z"
-      },
-      {
-        "id": "youtube",
-        "key": "youtube",
-        "label": "YouTube",
-        "display": "@ashimdesigns26",
-        "href": "https://www.youtube.com/@ashimdesigns26"
-      },
-      {
-        "id": "discord",
-        "key": "discord",
-        "label": "Discord",
-        "display": "Join Server",
-        "href": "https://discord.gg/8PhKntrGrY"
+        "display": "@ChandU_designs",
+        "href": "https://www.instagram.com/alien.editz.63/"
       },
       {
         "id": "email",
         "key": "email",
         "label": "Email",
-        "display": "ashim.designs26@gmail.com",
-        "href": "mailto:ashim.designs26@gmail.com"
-      },
-      {
-        "id": "fiverr",
-        "key": "fiverr",
-        "label": "Fiverr",
-        "display": "Order on Fiverr",
-        "href": "https://www.fiverr.com/ashim_trivedi1/design-premium-professional-viral-youtube-thumbnails"
+        "display": "chandaulaashim@gmail.com",
+        "href": "mailto:chandaulaashim@gmail.com"
       }
     ],
     "resume": {
-      "path": "",
+      "path": "assets/uploads/resume/resume-df24d69a749185b04229.pdf",
       "label": "Download resume"
     }
   },
   "footer": {
-    "brand": "Ashim Designs",
-    "tagline": "FREELANCE GRAPHIC DESIGNER · THUMBNAILS & CREATIVE WORK",
+    "brand": "ChandU Designs",
+    "tagline": "GRAPHIC DESIGNER · THUMBNAILS & CREATIVE DESIGNER",
     "backToTop": "↑   Back to top",
-    "copyright": "© 2026 Ashim Designs. All Rights Reserved."
+    "copyright": "© 2026 ChandU Designs. All Rights Reserved."
   },
   "schemaVersion": 2
 }
