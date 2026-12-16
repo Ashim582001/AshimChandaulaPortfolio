@@ -631,10 +631,10 @@
       },
       {
         "id": "onimusha-15",
-        "title": "ONIMUSHA",
+        "title": "The Truth about Male and Female Rights | Roshani Poudyal",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Podcast",
         "date": "",
         "role": "",
         "tools": [],
@@ -643,14 +643,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1535223289827-42f1e9919769",
+          "path": "assets/uploads/projects/onimusha-15/cover-4ed96296fe4581748fe3.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample ONIMUSHA thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "onimusha-15-4ed96296fe45-9grjg_1m",
+            "path": "assets/uploads/projects/onimusha-15/gallery-4ed96296fe45-4ed96296fe4581748fe3.jpg",
+            "alt": "The Truth about Male and Female Rights | Roshani Poudyal gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=lk5W1tByUYY&t=20s",
           "behance": "",
           "instagram": ""
         },
@@ -661,10 +667,10 @@
       },
       {
         "id": "granny-hot-air-16",
-        "title": "GRANNY: HOT AIR",
+        "title": "Inside RABI-BALEN-KULMAN's Alignment Story: New Raswapa | Ojaswi Raj Thapa",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Podcast",
         "date": "",
         "role": "",
         "tools": [],
@@ -673,14 +679,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23",
+          "path": "assets/uploads/projects/granny-hot-air-16/cover-23a278adf325e31b409d.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample GRANNY: HOT AIR thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "granny-hot-air-16-23a278adf325-rc6ll-yo",
+            "path": "assets/uploads/projects/granny-hot-air-16/gallery-23a278adf325-23a278adf325e31b409d.jpg",
+            "alt": "Inside RABI-BALEN-KULMAN's Alignment Story: New Raswapa | Ojaswi Raj Thapa gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=fYqagknAJwA&t=512s",
           "behance": "",
           "instagram": ""
         },
@@ -691,10 +703,10 @@
       },
       {
         "id": "the-cjp-stroke-17",
-        "title": "THE CJP STROKE",
+        "title": "“I Was Shot on September 8” – Here’s What Really Happened | Shantanu Dhakal |",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Podcast",
         "date": "",
         "role": "",
         "tools": [],
@@ -703,14 +715,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+          "path": "assets/uploads/projects/the-cjp-stroke-17/cover-7333c8ae1d8f85d6cb88.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample THE CJP STROKE thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "the-cjp-stroke-17-7333c8ae1d8f-tsp9a2s3",
+            "path": "assets/uploads/projects/the-cjp-stroke-17/gallery-7333c8ae1d8f-7333c8ae1d8f85d6cb88.jpg",
+            "alt": "“I Was Shot on September 8” – Here’s What Really Happened | Shantanu Dhakal | gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=RBz7OUDWdyQ&t=1431s",
           "behance": "",
           "instagram": ""
         },
@@ -721,10 +739,10 @@
       },
       {
         "id": "war-dogs-18",
-        "title": "WAR DOGS",
+        "title": "https://www.youtube.com/watch?v=lpiHvtdtWfw",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Podcast",
         "date": "",
         "role": "",
         "tools": [],
@@ -733,14 +751,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+          "path": "assets/uploads/projects/war-dogs-18/cover-1a26cf7a4bcbff7e1a7f.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample WAR DOGS thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "war-dogs-18-1a26cf7a4bcb-6mrmj-ip",
+            "path": "assets/uploads/projects/war-dogs-18/gallery-1a26cf7a4bcb-1a26cf7a4bcbff7e1a7f.jpg",
+            "alt": "https://www.youtube.com/watch?v=lpiHvtdtWfw gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=lpiHvtdtWfw",
           "behance": "",
           "instagram": ""
         },
