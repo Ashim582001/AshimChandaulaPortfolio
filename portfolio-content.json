@@ -775,10 +775,10 @@
       },
       {
         "id": "the-documentary-19",
-        "title": "THE DOCUMENTARY",
+        "title": "How To Use LinkedIn To Find a Job (Without Applying)",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Talking Head",
         "date": "",
         "role": "",
         "tools": [],
@@ -787,14 +787,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1485846234645-a62644f84728",
+          "path": "assets/uploads/projects/the-documentary-19/cover-59ef1ee03a2557867109.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample THE DOCUMENTARY thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "the-documentary-19-59ef1ee03a25-it9_infa",
+            "path": "assets/uploads/projects/the-documentary-19/gallery-59ef1ee03a25-59ef1ee03a2557867109.jpg",
+            "alt": "How To Use LinkedIn To Find a Job (Without Applying) gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=wvPb02_3V1A&t=445s",
           "behance": "",
           "instagram": ""
         },
@@ -805,10 +811,10 @@
       },
       {
         "id": "nokia-story-20",
-        "title": "NOKIA STORY",
+        "title": "The Hidden Job Market: How to Get Hired in the UK Without Applying.",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Talking Head",
         "date": "",
         "role": "",
         "tools": [],
@@ -817,14 +823,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+          "path": "assets/uploads/projects/nokia-story-20/cover-9f83ace90e9dce3ece23.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample NOKIA STORY thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "nokia-story-20-9f83ace90e9d-n9t7yqt4",
+            "path": "assets/uploads/projects/nokia-story-20/gallery-9f83ace90e9d-9f83ace90e9dce3ece23.jpg",
+            "alt": "The Hidden Job Market: How to Get Hired in the UK Without Applying. gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=2vO7urXHlOs&t=14s",
           "behance": "",
           "instagram": ""
         },
@@ -835,10 +847,10 @@
       },
       {
         "id": "wolverine-21",
-        "title": "WOLVERINE",
+        "title": "Gold vs Bitcoin: The Winner Depends On When You Start",
         "shortDescription": "",
         "description": "",
-        "category": "CTR CONCEPT",
+        "category": "Tlking Head",
         "date": "",
         "role": "",
         "tools": [],
@@ -847,14 +859,20 @@
         "process": "",
         "designSystem": "",
         "coverImage": {
-          "path": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+          "path": "assets/uploads/projects/wolverine-21/cover-3d00254ad066d4cb6b24.jpg",
           "cardQuery": "?auto=format&fit=crop&w=1000&q=82",
           "lightboxQuery": "?auto=format&fit=crop&w=1800&q=90",
-          "alt": "Sample WOLVERINE thumbnail placeholder"
+          "alt": ""
         },
-        "galleryImages": [],
+        "galleryImages": [
+          {
+            "id": "wolverine-21-3d00254ad066-xhwevnlb",
+            "path": "assets/uploads/projects/wolverine-21/gallery-3d00254ad066-3d00254ad066d4cb6b24.jpg",
+            "alt": "Gold vs Bitcoin: The Winner Depends On When You Start gallery image"
+          }
+        ],
         "links": {
-          "website": "",
+          "website": "https://www.youtube.com/watch?v=hasavRN9-nM",
           "behance": "",
           "instagram": ""
         },
